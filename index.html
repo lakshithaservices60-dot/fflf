@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TCMH Transaction Panel</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+.logo{
+    text-align:center;
+    font-size:55px;
+    font-weight:bold;
+    margin-bottom:20px;
+    letter-spacing:5px;
+    background:linear-gradient(90deg,#00e5ff,#ffffff,#00e5ff);
+    background-size:300%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:glow 4s linear infinite;
+}
+
+@keyframes glow{
+    0%{background-position:0%;}
+    100%{background-position:300%;}
+}
+
+.topbar{
+    display:flex;
+    justify-content:flex-start;
+    margin-bottom:20px;
+}
+
+.timer{
+    background:#111;
+    border:2px solid #fff;
+    padding:10px 20px;
+    border-radius:12px;
+    font-size:24px;
+    font-weight:bold;
+    box-shadow:0 0 10px #fff;
+}
+
+.card{
+    background:#111;
+    border:1px solid #fff;
+    border-radius:15px;
+    padding:15px;
+    margin-bottom:15px;
+    box-shadow:0 0 10px rgba(255,255,255,0.2);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#00e5ff;
+}
+
+.progress-box{
+    width:100%;
+    height:28px;
+    background:#333;
+    border-radius:30px;
+    overflow:hidden;
+    margin:12px 0;
+    border:1px solid #fff;
+}
+
+.progress{
+    height:100%;
+    text-align:center;
+    line-height:28px;
+    color:#000;
+    font-weight:bold;
+    background:linear-gradient(90deg,#ffffff,#00e5ff);
+}
+
+.success{
+    width:100%;
+}
+
+.pending{
+    width:70%;
+    background:linear-gradient(90deg,#ff9800,#fff176);
+}
+
+.details{
+    line-height:1.8;
+    font-size:15px;
+}
+
+.status{
+    color:#00ff99;
+    font-weight:bold;
+}
+
+.reject{
+    color:#ff4d4d;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">TCMH</div>
+
+    <div class="topbar">
+        <div class="timer" id="timer">4H 30M 00S</div>
+    </div>
+
+    <!-- 1 -->
+    <div class="card">
+        <h3>Transaction 01</h3>
+        <div class="progress-box">
+            <div class="progress success">100%</div>
+        </div>
+
+        <div class="details">
+            Date : 2026/05/27 <br>
+            Amount Success : 4445/- <br>
+            Completely Account Pass <br>
+            Ac Number : ****243 <br>
+            W.A.A.S WIKRAMARATHNA - BOC <br>
+            <span class="status">SUCCESS</span>
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+        <h3>Transaction 02</h3>
+        <div class="progress-box">
+            <div class="progress success">100%</div>
+        </div>
+
+        <div class="details">
+            Date : 2026/05/28 <br>
+            Amount Success : 14445/- <br>
+            Completely Account Pass <br>
+            Ac Number : ****243 <br>
+            W.A.A.S WIKRAMARATHNA - BOC <br>
+            <span class="status">SUCCESS</span>
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+        <h3>Transaction 03</h3>
+        <div class="progress-box">
+            <div class="progress success">100%</div>
+        </div>
+
+        <div class="details">
+            Date : 2026/05/28 <br>
+            Amount Success : ATM 1000/- <br>
+            Completely Account Pass <br>
+            Ac Number : ****243 <br>
+            W.A.A.S WIKRAMARATHNA - BOC <br>
+            <span class="status">SUCCESS</span>
+        </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+        <h3>Transaction 04</h3>
+        <div class="progress-box">
+            <div class="progress success">100%</div>
+        </div>
+
+        <div class="details">
+            Date : 2026/05/28 <br>
+            Amount Success : ATM 1000/- <br>
+            Completely Account Pass <br>
+            Ac Number : ****243 <br>
+            W.A.A.S WIKRAMARATHNA - BOC <br>
+            <span class="status">SUCCESS</span>
+        </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="card">
+        <h3>Transaction 05</h3>
+        <div class="progress-box">
+            <div class="progress success">100%</div>
+        </div>
+
+        <div class="details">
+            Date : 2026/05/28 <br>
+            Amount Success : ATM 4000/- <br>
+            Completely Account Pass <br>
+            Ac Number : ****243 <br>
+            W.A.A.S WIKRAMARATHNA - BOC <br>
+            <span class="status">SUCCESS</span>
+        </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="card">
+        <h3>Transaction 06</h3>
+        <div class="progress-box">
+            <div class="progress success">100%</div>
+        </div>
+
+        <div class="details">
+            Date : 2026/05/28 <br>
+            Amount Success : ATM 13550/- <br>
+            Completely Account Pass <br>
+            Ac Number : ****243 <br>
+            W.A.A.S WIKRAMARATHNA - BOC <br>
+            <span class="status">SUCCESS</span>
+        </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="card">
+        <h3>Transaction 07</h3>
+        <div class="progress-box">
+            <div class="progress success">100%</div>
+        </div>
+
+        <div class="details">
+            Date : 2026/05/28 <br>
+            Amount Success : ATM 13550/- <br>
+            Completely Account Pass <br>
+            Ac Number : ****243 <br>
+            W.A.A.S WIKRAMARATHNA - BOC <br>
+            <span class="status">SUCCESS</span>
+        </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="card">
+        <h3>Transaction 08</h3>
+        <div class="progress-box">
+            <div class="progress success">100%</div>
+        </div>
+
+        <div class="details">
+            Date : 2026/05/28 <br>
+            Amount Success : ATM 6800/- <br>
+            Completely Account Pass <br>
+            Ac Number : ****243 <br>
+            W.A.A.S WIKRAMARATHNA - BOC <br>
+            <span class="status">SUCCESS</span>
+        </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="card">
+        <h3>Transaction 09</h3>
+        <div class="progress-box">
+            <div class="progress pending">70%</div>
+        </div>
+
+        <div class="details">
+            Ac Number : ****243 <br>
+            W.A.A.S WIKRAMARATHNA - BOC <br>
+            Pending : 70% <br>
+            Reject Amount : 7650/- <br>
+            <span class="reject">PENDING</span>
+        </div>
+    </div>
+
+</div>
+
+<script>
+
+let totalSeconds = (4 * 60 * 60) + (30 * 60);
+
+function updateTimer(){
+
+    let hours = Math.floor(totalSeconds / 3600);
+    let minutes = Math.floor((totalSeconds % 3600) / 60);
+    let seconds = totalSeconds % 60;
+
+    document.getElementById("timer").innerHTML =
+        `${hours}H ${minutes}M ${seconds}S`;
+
+    if(totalSeconds > 0){
+        totalSeconds--;
+    }
+}
+
+setInterval(updateTimer,1000);
+
+</script>
+
+</body>
+</html>
